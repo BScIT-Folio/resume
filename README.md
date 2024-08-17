@@ -1,4 +1,4 @@
-# Responsive Online Resume
+# Responsive Online Resume (Under Maintenanace - htmltopdf deprecation change)
 
 ### Make your network your networth with this IT resume
 
@@ -15,4 +15,4 @@ Tech Stack:
 - [Photopea](https://www.photopea.com/)
 
 ### Review My Curriculum Vitae as an IT specialist
-![preview img](assets/img/resources/profile-img.png)
+![preview img](assets/img/resource/preview.png)
