@@ -1,4 +1,4 @@
-# Responsive Online Resume (Under Maintenanace - htmltopdf deprecation change)
+# Responsive Online Resume
 
 ### Make your network your networth with this IT resume
 
