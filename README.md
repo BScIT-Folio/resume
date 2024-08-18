@@ -1,4 +1,4 @@
-# Responsive Online Resume (Under Maintenanace - htmltopdf deprecation change)
+# Responsive Online Resume
 
 ### Make your network your networth with this IT resume
 
@@ -11,7 +11,6 @@
 Tech Stack:
 - [Responsive Html Code](https://www.w3schools.com/html/)
 - [CDNJS - remix 4.2.0](https://cdnjs.com/libraries/remixicon/4.2.0)
-- [Validation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
 - [Photopea](https://www.photopea.com/)
 
 ### Review My Curriculum Vitae as an IT specialist
