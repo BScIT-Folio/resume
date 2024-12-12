@@ -410,11 +410,11 @@ img {
 }
 .download-btn {
   --tw-bg-opacity: 1;
-  background-color: rgba(139, 92, 246, var(--tw-bg-opacity));
+  background-color: rgb(218, 165, 32, var(--tw-bg-opacity));
 }
 .group:hover .download-btn {
   --tw-bg-opacity: 1;
-  background-color: rgba(124, 58, 237, var(--tw-bg-opacity));
+  background-color: black;
 }
 .download-btn {
   border-top-left-radius: 0.5rem;
@@ -440,7 +440,7 @@ img {
 }
 .download-btn-icon {
   --tw-bg-opacity: 1;
-  background-color: rgba(124, 58, 237, var(--tw-bg-opacity));
+  background-color: rgb(218, 165, 32, var(--tw-bg-opacity));
   border-top-right-radius: 0.5rem;
   border-bottom-right-radius: 0.5rem;
   padding-top: 0.75rem;
@@ -475,7 +475,7 @@ img {
   align-items: center;
   font-weight: 500;
   --tw-text-opacity: 1;
-  color: rgba(139, 92, 246, var(--tw-text-opacity));
+  color: goldenrod;
 }
 .social-link-hover:hover {
   --tw-text-opacity: 1;
