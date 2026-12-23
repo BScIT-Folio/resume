@@ -34,13 +34,13 @@ SUMMARY = (
 
 CORE_SKILLS = [
     ("Systems Analysis & Architecture",
-     "Problem identification by applying design for business requirements analysis, systems "
+     "Identifying problems and designing solutions through business requirements analysis, systems "
      "evaluation, architectural design, scalability assessment and technical problem-solving."),
     ("Software Engineering & Integration",
-     "Systems development operations for full-stack development, API integration, AI agent "
+     "Full-stack development, API integration, AI agent "
      "orchestration, context engineering and software development lifecycle (SDLC) automation."),
     ("Systems Design, Delivery & Operational Support",
-     "Solution delivery for cloud deployment, containerisation, CI/CD automation, production "
+     "Solution delivery across cloud deployment, containerisation, CI/CD automation, production "
      "monitoring, root cause analysis and operational continuity."),
 ]
 
@@ -85,14 +85,14 @@ EXPERIENCE = [
             "Automated builds and deployments with Docker and CI/CD pipelines, collaborating "
             "with remote teams to review code and release updates.",
         ],
-        "stack": ("Tech stack", "React, Laravel, PHP, JavaScript, TypeScript, MySQL, Docker, "
+        "stack": ("Technology Stack", "React, Laravel, PHP, JavaScript, TypeScript, MySQL, Docker, "
                   "Git, Linux, REST APIs"),
     },
     {
         "role": "Software Systems Developer (Full-time)",
         "company": "MDS Collivery - Johannesburg",
         "dates": "January 2018 – July 2019",
-        "intro": "Supported the development and optimization of logistics systems handling high "
+        "intro": "Supported the development and optimisation of logistics systems handling high "
                  "transaction volumes. Focused on backend reliability, real-time processing, "
                  "and system stability.",
         "duties": [
@@ -103,7 +103,7 @@ EXPERIENCE = [
             "Monitored production systems and investigated application faults to maintain "
             "service availability.",
         ],
-        "stack": ("Tech stack", "PHP, Laravel, SQL/MySQL, Linux, Docker, Jenkins, CI/CD, Git"),
+        "stack": ("Technology Stack", "PHP, Laravel, SQL/MySQL, Linux, Docker, Jenkins, CI/CD, Git"),
     },
     {
         "role": "Junior Networking Technician (Full-time)",
@@ -134,7 +134,7 @@ EDUCATION = [
                 "text": "Developed a centralised student management platform integrating secure "
                         "authentication, registration workflows and administrative dashboards.",
                 "links": [
-                    ("Organization", "https://github.com/Programmers-Odyssey"),
+                    ("Organisation", "https://github.com/Programmers-Odyssey"),
                     ("Project Link",
                      "https://github.com/orgs/Programmers-Odyssey/repositories"),
                 ],
@@ -145,7 +145,7 @@ EDUCATION = [
                 "text": "Developed a mobile web application supporting task management, defect "
                         "tracking and development workflow visibility.",
                 "links": [
-                    ("Organization", "https://github.com/Developers-Odyssey"),
+                    ("Organisation", "https://github.com/Developers-Odyssey"),
                     ("Project Link",
                      "https://github.com/Developers-Odyssey/project_task_app"),
                 ],
@@ -154,8 +154,8 @@ EDUCATION = [
         ],
     },
     {
-        "school": "Diploma in Software Development",
-        "award": "",
+        "school": "Belgium Campus ITversity",
+        "award": "Diploma in Software Development",
         "dates": "2013 – 2016",
         "projects": [
             {
@@ -231,12 +231,11 @@ CASE_STUDIES = [
     },
     {
         "name": "INETAXIS - Digital Marketing Agency Platform",
-        "text": "A collaboration as a backend support specialist providing an intelligent "
-                "customer support platform incorporating ticket classification, knowledge "
-                "retrieval and automated service workflow for clients found in the heart of "
-                "Johannesburg.",
+        "text": "Collaborated as a backend support specialist on an intelligent customer "
+                "support platform with ticket classification, knowledge retrieval and automated "
+                "service workflows for clients in Johannesburg.",
         "links": [
-            ("E-Commerce solutions", "https://www.inetaxis.co.za/ecommerce/"),
+            ("E-commerce Solutions", "https://www.inetaxis.co.za/ecommerce/"),
             ("Website Link", "https://www.inetaxis.co.za/"),
         ],
         "stack": ("Technology Stack", "PHP, WordPress, OpenAI API, MySQL"),

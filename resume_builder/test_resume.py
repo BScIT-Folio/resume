@@ -12,9 +12,6 @@ DOCX = build.WORD
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 VOID = {"meta", "link", "br", "img", "input", "hr", "rect", "path", "circle"}
 
-# The page words this heading differently from the Word document.
-CORRECTIONS = {"Case-Studies": "Case Studies"}
-
 
 def words(text):
     return re.findall(r"[a-z0-9+#@.]*[a-z0-9+#]", text.lower())
@@ -87,8 +84,6 @@ class ResumeTest(unittest.TestCase):
         for paragraph in root.iter(W + "p"):
             text = "".join(n.text or "" if n.tag == W + "t" else " "
                            for n in paragraph.iter() if n.tag in (W + "t", W + "tab"))
-            for wrong, right in CORRECTIONS.items():
-                text = text.replace(wrong, right)
             text = text.replace("code.Key", "code. Key")
             wanted = words(text)
             if not wanted:
