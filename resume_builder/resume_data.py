@@ -27,7 +27,7 @@ QUICK_LINKS = [
 
 SUMMARY = (
     "PHP Developer with 7+ years of experience building and supporting web applications "
-    "for business operations. I specialise in Python, Laravel, REST APIs and database "
+    "for business operations. I specialise in PHP, Laravel, REST APIs and database "
     "performance. My background in network infrastructure informs how I design, deploy "
     "and troubleshoot production systems."
 )
@@ -99,7 +99,7 @@ EXPERIENCE = [
             "Developed PHP backend services for high-volume logistics transactions and "
             "real-time data processing.",
             "Optimised SQL queries to improve the performance of operational reports.",
-            "Implemented testing and deployment workflows using Docker and Jenkins",
+            "Implemented testing and deployment workflows using Docker and Jenkins.",
             "Monitored production systems and investigated application faults to maintain "
             "service availability.",
         ],
@@ -221,8 +221,8 @@ CASE_STUDIES = [
     },
     {
         "name": "Walk Run Cycle - Community Health Engagement Platform",
-        "text": "Integrated online retail solution supporting inventory management, payment "
-                "processing and order fulfilment automation.",
+        "text": "WordPress platform for finding walking, running and cycling routes across UK "
+                "cities, with a companion mobile app.",
         "links": [
             ("Feature Showcase", "https://walkruncycle.com/"),
             ("Website Link", "https://walkruncycle.com/"),
