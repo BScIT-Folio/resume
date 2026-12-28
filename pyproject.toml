@@ -1,0 +1,7 @@
+[project]
+name = "resume"
+version = "1.0.0"
+description = "Digital resume of Mr Karabo Nhlamulo Magongwa, PHP Developer"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []

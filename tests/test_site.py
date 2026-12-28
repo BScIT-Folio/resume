@@ -1,4 +1,4 @@
-"""Checks the built page against the Word document: python test_resume.py"""
+"""Checks the built page against the resume and its Word version."""
 import base64
 import re
 import unittest
@@ -6,9 +6,13 @@ import zipfile
 from html.parser import HTMLParser
 from xml.etree import ElementTree
 
-import build
+from resume.assets import ASSETS_DIR, AssetLibrary
+from resume.builder import SiteBuilder
+from resume.config import Settings
+from resume.content import RESUME
+from resume.pdf import PdfPrinter
 
-DOCX = build.WORD
+DOCX = ASSETS_DIR / "resume.docx"
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 VOID = {"meta", "link", "br", "img", "input", "hr", "rect", "path", "circle"}
 
@@ -46,15 +50,19 @@ class Page(HTMLParser):
             self.text.append(text)
 
 
-class ResumeTest(unittest.TestCase):
+class SiteTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.html = build.OUTPUT.read_text(encoding="utf-8")
+        cls.builder = SiteBuilder(RESUME, AssetLibrary(), PdfPrinter(),
+                                  Settings.from_environment().output_dir)
+        cls.html = cls.builder.page_path.read_text(encoding="utf-8")
+        cls.pdf = cls.builder.pdf_path.read_bytes()
         cls.page = Page(cls.html)
         cls.words = words(" ".join(cls.page.text))
 
     def test_output_is_current(self):
-        self.assertEqual(self.html, build.render(), "run build.py")
+        self.assertEqual(self.html, self.builder.render_page(self.pdf),
+                         "run python -m resume build")
 
     def test_markup_is_balanced(self):
         self.assertEqual((self.page.errors, self.page.open), ([], []))
@@ -71,10 +79,10 @@ class ResumeTest(unittest.TestCase):
         files = {name: base64.b64decode(url.split("base64,")[1])
                  for name, url in self.page.downloads}
         self.assertEqual(files, {
-            "Mr Karabo Nhlamulo Magongwa Resume.pdf": build.PDF.read_bytes(),
-            "Mr Karabo Nhlamulo Magongwa Resume.docx": build.WORD.read_bytes(),
+            "Mr Karabo Nhlamulo Magongwa Resume.pdf": self.pdf,
+            "Mr Karabo Nhlamulo Magongwa Resume.docx": DOCX.read_bytes(),
         })
-        self.assertTrue(build.PDF.read_bytes().startswith(b"%PDF"))
+        self.assertTrue(self.pdf.startswith(b"%PDF"))
 
     def test_every_document_paragraph_is_on_the_page(self):
         with zipfile.ZipFile(DOCX) as archive:
